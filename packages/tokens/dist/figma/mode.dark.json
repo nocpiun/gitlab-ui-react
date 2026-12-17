@@ -5169,7 +5169,7 @@
     }
   },
   "🔒/table-row-background-color-hover": {
-    "$value": "{highlight-target-background-color}",
+    "$value": "{action-neutral-background-color-hover}",
     "$type": "color",
     "$description": "Used for the background of a table row in hover state.",
     "$extensions": {
